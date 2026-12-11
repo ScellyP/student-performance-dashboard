@@ -2,6 +2,7 @@ S:\Projects\student-performance-dashboard\src\main\java\edu\studentdashboard\Att
 S:\Projects\student-performance-dashboard\src\main\java\edu\studentdashboard\Calculator.java
 S:\Projects\student-performance-dashboard\src\main\java\edu\studentdashboard\CiaCalculator.java
 S:\Projects\student-performance-dashboard\src\main\java\edu\studentdashboard\CreditCalculator.java
+S:\Projects\student-performance-dashboard\src\main\java\edu\studentdashboard\DashboardRegistry.java
 S:\Projects\student-performance-dashboard\src\main\java\edu\studentdashboard\DashboardService.java
 S:\Projects\student-performance-dashboard\src\main\java\edu\studentdashboard\DashboardStorage.java
 S:\Projects\student-performance-dashboard\src\main\java\edu\studentdashboard\DataUtil.java
@@ -9,4 +10,6 @@ S:\Projects\student-performance-dashboard\src\main\java\edu\studentdashboard\Gpa
 S:\Projects\student-performance-dashboard\src\main\java\edu\studentdashboard\GradeCalculator.java
 S:\Projects\student-performance-dashboard\src\main\java\edu\studentdashboard\Main.java
 S:\Projects\student-performance-dashboard\src\main\java\edu\studentdashboard\ScoreCalculator.java
+S:\Projects\student-performance-dashboard\src\main\java\edu\studentdashboard\SessionManager.java
 S:\Projects\student-performance-dashboard\src\main\java\edu\studentdashboard\SyllabusCatalog.java
+S:\Projects\student-performance-dashboard\src\main\java\edu\studentdashboard\UserStore.java

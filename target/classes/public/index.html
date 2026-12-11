@@ -52,9 +52,38 @@
         <i></i><span>Connecting…</span>
         <button type="button" data-act="retry-save" hidden>Retry</button>
       </div>
+
+      <div class="account" id="account" hidden>
+        <span id="account-name"></span>
+        <button type="button" id="logout">Sign out</button>
+      </div>
     </aside>
 
     <main id="view" tabindex="-1" aria-live="polite"></main>
+
+    <div id="auth" class="auth" hidden>
+      <form id="auth-form" class="auth-card" autocomplete="on" novalidate>
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20V11M12 20V4M19 20v-6"/></svg>
+          </span>
+          <div>
+            <strong>Performance</strong>
+            <span>Student dashboard</span>
+          </div>
+        </div>
+        <h1 id="auth-title">Sign in</h1>
+        <p id="auth-msg" class="auth-msg" role="alert" hidden></p>
+        <label>Username
+          <input id="auth-user" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required />
+        </label>
+        <label>Password
+          <input id="auth-pass" name="password" type="password" autocomplete="current-password" required />
+        </label>
+        <button type="submit" class="btn primary" id="auth-submit">Sign in</button>
+        <button type="button" class="auth-switch" id="auth-switch">New here? Create an account</button>
+      </form>
+    </div>
 
     <div id="toast" role="status" aria-live="polite">
       <span></span>

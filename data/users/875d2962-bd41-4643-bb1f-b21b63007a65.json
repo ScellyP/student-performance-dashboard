@@ -1,0 +1,199 @@
+{
+  "version" : 2,
+  "periods" : [ {
+    "subjects" : [ {
+      "id" : "24f34e42-fe60-4ef3-985c-3e931bbe7c9b",
+      "name" : "1BMATCS301 — Probability, Distributions and Statistics",
+      "courseCode" : "1BMATCS301",
+      "syllabusScheme" : "VTU 2025",
+      "credits" : 4.0,
+      "desiredScore" : null,
+      "marks" : {
+        "9d4acb47-73bc-4f27-88d3-1de6596f8a5e" : 36.0
+      },
+      "attendance" : {
+        "mode" : "percent",
+        "attended" : null,
+        "total" : null,
+        "percent" : 70.0
+      },
+      "examIds" : [ "9d4acb47-73bc-4f27-88d3-1de6596f8a5e", "36d6ec33-0b73-4b48-a097-7da2388e45e3", "a1929fcb-648e-4969-8abe-1b0ed6220926" ],
+      "formulaId" : ""
+    }, {
+      "id" : "01de1de5-4152-43c7-b0ef-4cea8552f56a",
+      "name" : "1BCS302 — Object Oriented Programming with Java",
+      "courseCode" : "1BCS302",
+      "syllabusScheme" : "VTU 2025",
+      "credits" : 4.0,
+      "desiredScore" : null,
+      "marks" : {
+        "9d4acb47-73bc-4f27-88d3-1de6596f8a5e" : 41.0
+      },
+      "attendance" : {
+        "mode" : "percent",
+        "attended" : null,
+        "total" : null,
+        "percent" : 100.0
+      },
+      "examIds" : [ "9d4acb47-73bc-4f27-88d3-1de6596f8a5e", "36d6ec33-0b73-4b48-a097-7da2388e45e3", "a1929fcb-648e-4969-8abe-1b0ed6220926" ],
+      "formulaId" : ""
+    }, {
+      "id" : "bea6f7eb-c9b0-449a-aec4-bea91bd9649d",
+      "name" : "1BCS303 — Digital Design and Computer Organization",
+      "courseCode" : "1BCS303",
+      "syllabusScheme" : "VTU 2025",
+      "credits" : 4.0,
+      "desiredScore" : null,
+      "marks" : {
+        "9d4acb47-73bc-4f27-88d3-1de6596f8a5e" : 42.0
+      },
+      "attendance" : {
+        "mode" : "percent",
+        "attended" : null,
+        "total" : null,
+        "percent" : 86.0
+      },
+      "examIds" : [ "9d4acb47-73bc-4f27-88d3-1de6596f8a5e", "36d6ec33-0b73-4b48-a097-7da2388e45e3", "a1929fcb-648e-4969-8abe-1b0ed6220926" ],
+      "formulaId" : ""
+    }, {
+      "id" : "23f48884-f46b-4b13-a4e2-81ac6151b5e9",
+      "name" : "1BCS304 — Operating Systems",
+      "courseCode" : "1BCS304",
+      "syllabusScheme" : "VTU 2025",
+      "credits" : 3.0,
+      "desiredScore" : null,
+      "marks" : {
+        "9d4acb47-73bc-4f27-88d3-1de6596f8a5e" : 31.0
+      },
+      "attendance" : {
+        "mode" : "percent",
+        "attended" : null,
+        "total" : null,
+        "percent" : 78.0
+      },
+      "examIds" : [ "9d4acb47-73bc-4f27-88d3-1de6596f8a5e", "36d6ec33-0b73-4b48-a097-7da2388e45e3", "a1929fcb-648e-4969-8abe-1b0ed6220926" ],
+      "formulaId" : ""
+    }, {
+      "id" : "2d5d9727-6f9c-4205-a5f1-c8983dd38aca",
+      "name" : "1BCS305 — Data Structures and Applications",
+      "courseCode" : "1BCS305",
+      "syllabusScheme" : "VTU 2025",
+      "credits" : 3.0,
+      "desiredScore" : null,
+      "marks" : {
+        "9d4acb47-73bc-4f27-88d3-1de6596f8a5e" : 50.0
+      },
+      "attendance" : {
+        "mode" : "percent",
+        "attended" : null,
+        "total" : null,
+        "percent" : 75.0
+      },
+      "examIds" : [ "9d4acb47-73bc-4f27-88d3-1de6596f8a5e", "36d6ec33-0b73-4b48-a097-7da2388e45e3", "a1929fcb-648e-4969-8abe-1b0ed6220926" ],
+      "formulaId" : ""
+    }, {
+      "id" : "28c228da-6997-40b3-8a73-e5ba73e25e61",
+      "name" : "1BCSL306 — Data Structures Laboratory",
+      "courseCode" : "1BCSL306",
+      "syllabusScheme" : "VTU 2025",
+      "credits" : 1.0,
+      "desiredScore" : null,
+      "marks" : { },
+      "attendance" : {
+        "mode" : "percent",
+        "attended" : null,
+        "total" : null,
+        "percent" : 74.0
+      },
+      "examIds" : [ "a1929fcb-648e-4969-8abe-1b0ed6220926" ],
+      "formulaId" : ""
+    }, {
+      "id" : "9b441af9-68e2-454f-aa6e-527d1698ead4",
+      "name" : "1BCSL307A — Project Management (with Git)",
+      "courseCode" : "1BCSL307A",
+      "syllabusScheme" : "VTU 2025",
+      "credits" : 1.0,
+      "desiredScore" : null,
+      "marks" : { },
+      "attendance" : {
+        "mode" : "percent",
+        "attended" : null,
+        "total" : null,
+        "percent" : 74.5
+      },
+      "examIds" : [ "a1929fcb-648e-4969-8abe-1b0ed6220926" ],
+      "formulaId" : ""
+    }, {
+      "id" : "8d09b3da-50a6-40b8-8798-d98f8ae668bd",
+      "name" : "1BCP308 — Community Project (Project-Based Learning)",
+      "courseCode" : "1BCP308",
+      "syllabusScheme" : "VTU 2025",
+      "credits" : 1.0,
+      "desiredScore" : null,
+      "marks" : { },
+      "attendance" : {
+        "mode" : "percent",
+        "attended" : null,
+        "total" : null,
+        "percent" : 56.0
+      },
+      "examIds" : [ "a1929fcb-648e-4969-8abe-1b0ed6220926" ],
+      "formulaId" : ""
+    } ],
+    "id" : "9c406605-3e37-4136-a652-c9512964898f",
+    "exams" : [ {
+      "id" : "9d4acb47-73bc-4f27-88d3-1de6596f8a5e",
+      "name" : "IA 1",
+      "date" : "",
+      "maxMarks" : 50.0
+    }, {
+      "id" : "36d6ec33-0b73-4b48-a097-7da2388e45e3",
+      "name" : "IA 2",
+      "date" : "",
+      "maxMarks" : 20.0
+    }, {
+      "id" : "a1929fcb-648e-4969-8abe-1b0ed6220926",
+      "name" : "FInals",
+      "date" : "",
+      "maxMarks" : 100.0
+    } ],
+    "formulas" : [ ],
+    "maxCredits" : 0.0,
+    "name" : "AIML Semester 3"
+  } ],
+  "selectedPeriod" : "9c406605-3e37-4136-a652-c9512964898f",
+  "minGpa" : 0.0,
+  "grades" : [ {
+    "name" : "O",
+    "minimumPercent" : 90.0,
+    "gradePoints" : 10.0
+  }, {
+    "name" : "A+",
+    "minimumPercent" : 80.0,
+    "gradePoints" : 9.0
+  }, {
+    "name" : "A",
+    "minimumPercent" : 70.0,
+    "gradePoints" : 8.0
+  }, {
+    "name" : "B+",
+    "minimumPercent" : 60.0,
+    "gradePoints" : 7.0
+  }, {
+    "name" : "B",
+    "minimumPercent" : 55.0,
+    "gradePoints" : 6.0
+  }, {
+    "name" : "C",
+    "minimumPercent" : 50.0,
+    "gradePoints" : 5.0
+  }, {
+    "name" : "P",
+    "minimumPercent" : 40.0,
+    "gradePoints" : 4.0
+  }, {
+    "name" : "F",
+    "minimumPercent" : 0.0,
+    "gradePoints" : 0.0
+  } ]
+}
