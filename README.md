@@ -2,7 +2,6 @@
 
 A self-hosted web application for organizing and tracking academic performance across study periods and semesters. Built with Java, Javalin, and a vanilla HTML/CSS/JavaScript single-page interface, it brings marks, credit-weighted GPA, attendance, configurable examinations, weighted CIA formulas, grade scales, and VTU 2025 course templates together in one place.
 
-> **Repository:** [ScellyP/student-performance-dashboard](https://github.com/ScellyP/student-performance-dashboard)
 
 ---
 
