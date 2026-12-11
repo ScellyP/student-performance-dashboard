@@ -1,0 +1,62 @@
+{
+  "version" : 2,
+  "periods" : [ {
+    "maxCredits" : 0.0,
+    "formulas" : [ ],
+    "exams" : [ ],
+    "id" : "9c406605-3e37-4136-a652-c9512964898f",
+    "subjects" : [ {
+      "id" : "24f34e42-fe60-4ef3-985c-3e931bbe7c9b",
+      "name" : "1BMATCS301 — Probability, Distributions and Statistics",
+      "courseCode" : "1BMATCS301",
+      "syllabusScheme" : "VTU 2025",
+      "credits" : 4.0,
+      "desiredScore" : null,
+      "marks" : { },
+      "attendance" : {
+        "mode" : "classes",
+        "attended" : null,
+        "total" : null,
+        "percent" : null
+      },
+      "examIds" : [ ],
+      "formulaId" : ""
+    } ],
+    "name" : "AIML Semester 3"
+  } ],
+  "selectedPeriod" : "9c406605-3e37-4136-a652-c9512964898f",
+  "minGpa" : 0.0,
+  "grades" : [ {
+    "gradePoints" : 10.0,
+    "minimumPercent" : 90.0,
+    "name" : "O"
+  }, {
+    "gradePoints" : 9.0,
+    "minimumPercent" : 80.0,
+    "name" : "A+"
+  }, {
+    "gradePoints" : 8.0,
+    "minimumPercent" : 70.0,
+    "name" : "A"
+  }, {
+    "gradePoints" : 7.0,
+    "minimumPercent" : 60.0,
+    "name" : "B+"
+  }, {
+    "gradePoints" : 6.0,
+    "minimumPercent" : 55.0,
+    "name" : "B"
+  }, {
+    "gradePoints" : 5.0,
+    "minimumPercent" : 50.0,
+    "name" : "C"
+  }, {
+    "gradePoints" : 4.0,
+    "minimumPercent" : 40.0,
+    "name" : "P"
+  }, {
+    "gradePoints" : 0.0,
+    "minimumPercent" : 0.0,
+    "name" : "F"
+  } ]
+}

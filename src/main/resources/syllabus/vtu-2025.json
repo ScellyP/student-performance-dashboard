@@ -1,0 +1,44 @@
+{
+  "scheme": "VTU B.E. Scheme 2025",
+  "effectiveFrom": "Academic year 2025-26",
+  "checkedOn": "2026-12-09",
+  "scopeNote": "Official source offers semesters 3 to 8. This checked starter catalog currently includes semesters 3 and 4. Non-credit NCMC and lateral-entry courses are excluded from GPA subjects.",
+  "branches": {
+    "CSE": {
+      "name": "Computer Science and Engineering",
+      "sourceUrl": "https://vtu.ac.in/pdf/2025syll3to8/34csesch.pdf",
+      "semesters": {
+        "3": { "courses": [
+          { "code": "1BMATCS301", "name": "Probability, Distributions and Statistics", "credits": 4 }, { "code": "1BCS302", "name": "Object Oriented Programming with Java", "credits": 4 }, { "code": "1BCS303", "name": "Digital Design and Computer Organization", "credits": 4 }, { "code": "1BCS304", "name": "Operating Systems", "credits": 3 }, { "code": "1BCS305", "name": "Data Structures and Applications", "credits": 3 }, { "code": "1BCSL306", "name": "Data Structures Laboratory", "credits": 1 }, { "code": "1BCSL307A", "name": "Project Management (with Git)", "credits": 1 }, { "code": "1BCP308", "name": "Community Project (Project-Based Learning)", "credits": 1 }
+        ] },
+        "4": { "courses": [
+          { "code": "1BCS401", "name": "Discrete Mathematics and Graph Theory", "credits": 4 }, { "code": "1BCS402", "name": "Database Management Systems", "credits": 4 }, { "code": "1BCS403", "name": "Computer Networks", "credits": 4 }, { "code": "1BCS404", "name": "Design and Analysis of Algorithms", "credits": 4 }, { "code": "1BCSL405", "name": "Algorithms Laboratory", "credits": 1 }, { "code": "1BXXL406x", "name": "Ability Enhancement Course (select the option offered by your college)", "credits": 1 }, { "code": "1BCS407", "name": "Biology for Computer Engineers", "credits": 2 }, { "code": "1BEP408", "name": "Environmental Science Project", "credits": 1 }
+        ] }
+      }
+    },
+    "ECE": {
+      "name": "Electronics and Communication Engineering",
+      "sourceUrl": "https://vtu.ac.in/pdf/2025syll3to8/34ecsch.pdf",
+      "semesters": {
+        "3": { "courses": [
+          { "code": "1BMATEC301", "name": "Transform Techniques and Optimization Theory", "credits": 4 }, { "code": "1BEC302", "name": "Digital System Design Using Verilog", "credits": 4 }, { "code": "1BEC303", "name": "Network Analysis", "credits": 4 }, { "code": "1BEC304", "name": "Analog Electronics and Linear Integrated Circuits", "credits": 3 }, { "code": "1BEC305", "name": "Python Programming", "credits": 3 }, { "code": "1BECL306", "name": "Analog Electronics and Linear Integrated Circuits Lab", "credits": 1 }, { "code": "1BECL307x", "name": "Ability Enhancement Course Laboratory (select the option offered by your college)", "credits": 1 }, { "code": "1BCP308", "name": "Community Project (Project-Based Learning) / Societal Project", "credits": 1 }
+        ] },
+        "4": { "courses": [
+          { "code": "1BMATEC401", "name": "Mathematics for Machine Learning", "credits": 3 }, { "code": "1BEC402", "name": "Applied Computer Organization and Microcontroller", "credits": 4 }, { "code": "1BEC403", "name": "Control Systems", "credits": 4 }, { "code": "1BEC404", "name": "Signals and Systems", "credits": 3 }, { "code": "1BECL405", "name": "Signals and Analog Communications Lab", "credits": 1 }, { "code": "1BECL406", "name": "Ability Enhancement Course Laboratory (select the option offered by your college)", "credits": 1 }, { "code": "1BEC407", "name": "Biology for Electrical and Electronics Engineers", "credits": 2 }, { "code": "1BEP408", "name": "Environmental Science Project", "credits": 1 }, { "code": "1BEC409", "name": "Introduction to Analog Communication Systems", "credits": 3 }
+        ] }
+      }
+    },
+    "AIML": {
+      "name": "Artificial Intelligence and Machine Learning",
+      "sourceUrl": "https://vtu.ac.in/pdf/2025syll3to8/34aimlsch.pdf",
+      "semesters": {
+        "3": { "courses": [
+          { "code": "1BMATCS301", "name": "Probability, Distributions and Statistics", "credits": 4 }, { "code": "1BCS302", "name": "Object Oriented Programming with Java", "credits": 4 }, { "code": "1BCS303", "name": "Digital Design and Computer Organization", "credits": 4 }, { "code": "1BCS304", "name": "Operating Systems", "credits": 3 }, { "code": "1BCS305", "name": "Data Structures and Applications", "credits": 3 }, { "code": "1BCSL306", "name": "Data Structures Laboratory", "credits": 1 }, { "code": "1BAIL307A", "name": "Exploratory Data Analysis", "credits": 1 }, { "code": "1BCP308", "name": "Community Project (Project-Based Learning) / Societal Project", "credits": 1 }
+        ] },
+        "4": { "courses": [
+          { "code": "1BAI401", "name": "Discrete Mathematics and Optimization Techniques", "credits": 4 }, { "code": "1BAI402", "name": "Design and Analysis of Algorithms", "credits": 4 }, { "code": "1BAI403", "name": "Database Management Systems", "credits": 4 }, { "code": "1BAI404", "name": "Machine Learning", "credits": 4 }, { "code": "1BAIL405", "name": "Machine Learning Laboratory", "credits": 1 }, { "code": "1BXXL406x", "name": "Ability Enhancement Course (select the option offered by your college)", "credits": 1 }, { "code": "1BCS407", "name": "Biology for Computer Engineers", "credits": 2 }, { "code": "1BEP408", "name": "Environmental Science Project", "credits": 1 }
+        ] }
+      }
+    }
+  }
+}
