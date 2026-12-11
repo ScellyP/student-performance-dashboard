@@ -169,8 +169,55 @@ async function api(path, opts) {
   } catch (e) {
     /* no body */
   }
+  if (res.status === 401 && !path.startsWith("/api/auth/")) {
+    showAuth("login", "Your session ended. Please sign in again.");
+    throw new Error("Please sign in.");
+  }
   if (!res.ok) throw new Error(body?.error || `Request failed (${res.status})`);
   return body;
+}
+
+/* ---------- accounts ---------- */
+let authMode = "login";
+function showAuth(mode, message) {
+  authMode = mode || "login";
+  const register = authMode === "register";
+  document.body.classList.add("signed-out");
+  $("#auth").hidden = false;
+  $("#auth-title").textContent = register ? "Create account" : "Sign in";
+  $("#auth-submit").textContent = register ? "Create account" : "Sign in";
+  $("#auth-switch").textContent = register ? "Already have an account? Sign in" : "New here? Create an account";
+  $("#auth-pass").autocomplete = register ? "new-password" : "current-password";
+  const msg = $("#auth-msg");
+  msg.textContent = message || "";
+  msg.hidden = !message;
+  $("#auth-user").focus();
+}
+async function submitAuth(e) {
+  e.preventDefault();
+  const btn = $("#auth-submit");
+  btn.disabled = true;
+  try {
+    await api("/api/auth/" + authMode, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ username: $("#auth-user").value, password: $("#auth-pass").value }),
+    });
+    location.reload(); // start fresh so nothing from a previous account is left on the page
+  } catch (error) {
+    const msg = $("#auth-msg");
+    msg.textContent = error.message;
+    msg.hidden = false;
+    btn.disabled = false;
+  }
+}
+async function signOut() {
+  try {
+    if (saveTimer) await flush();
+    await api("/api/auth/logout", { method: "POST" });
+  } finally {
+    location.reload();
+  }
 }
 async function refreshSummary() {
   const id = state.selectedPeriod;
@@ -1037,7 +1084,18 @@ async function start() {
   document.addEventListener("click", onClick);
   document.addEventListener("keydown", onKey);
   $("#nav").addEventListener("click", (e) => { const b = e.target.closest("[data-view]"); if (b) go(b.dataset.view); });
+  $("#auth-form").addEventListener("submit", submitAuth);
+  $("#auth-switch").addEventListener("click", () => showAuth(authMode === "login" ? "register" : "login"));
+  $("#logout").addEventListener("click", signOut);
   try {
+    const me = await api("/api/auth/me");
+    if (!me.user) {
+      showAuth("login");
+      setStatus("loading", "Signed out");
+      return;
+    }
+    $("#account-name").textContent = me.user;
+    $("#account").hidden = false;
     state = await api("/api/state");
     normalize();
     await refreshSummary();

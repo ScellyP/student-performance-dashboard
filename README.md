@@ -11,7 +11,16 @@ mvn compile exec:java
 Open http://localhost:7070. Use another port with `mvn compile exec:java -Ddashboard.port=8080`.
 (`compile` matters: it copies the updated frontend files into `target/classes`.)
 
-Data is saved to `data/student-dashboard.json`. Pass a different file as the first argument to use it instead.
+## Multiple users
+
+Many people can use the dashboard at the same time. Each person creates an account (username + password) on the first screen and gets their own private data; nobody sees anyone else's marks.
+
+- Accounts are stored in `data/users.txt` (passwords are salted PBKDF2 hashes, never plain text).
+- Each user's dashboard is saved to `data/users/<id>.json`.
+- The **first** account you create starts with a copy of your existing `data/student-dashboard.json`, so earlier data is kept. Pass a different old file as the first argument to import that one instead.
+- Use another data folder with `-Ddashboard.dataDir=/path/to/folder`.
+- Sign-ins last 7 days and are kept in memory, so restarting the server signs everyone out (their data stays).
+- To let others on your network use it, share `http://<your-ip>:7070`. Over the internet, put it behind HTTPS (a reverse proxy) so passwords aren't sent in plain text.
 
 ## Test
 

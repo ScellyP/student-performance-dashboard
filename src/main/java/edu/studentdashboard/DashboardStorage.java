@@ -27,9 +27,15 @@ public class DashboardStorage {
         return Files.readString(stateFile);
     }
 
+    /** Writes to a temp file first, then swaps it in, so a crash never leaves a half-written file. */
     public void save(String rawJson) throws Exception {
-        Files.writeString(stateFile, rawJson);
-        System.out.println("Saved dashboard data to: " + stateFile);
+        Path tmp = stateFile.resolveSibling(stateFile.getFileName() + ".tmp");
+        Files.writeString(tmp, rawJson);
+        try {
+            Files.move(tmp, stateFile, StandardCopyOption.REPLACE_EXISTING, StandardCopyOption.ATOMIC_MOVE);
+        } catch (AtomicMoveNotSupportedException e) {
+            Files.move(tmp, stateFile, StandardCopyOption.REPLACE_EXISTING);
+        }
     }
 
     public void backup(String fileName, String rawText) throws Exception {
